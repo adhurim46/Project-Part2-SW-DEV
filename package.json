@@ -1,0 +1,35 @@
+{
+  "name": "coworking-space-booking-app",
+  "version": "1.0.0",
+  "description": "A co-working space booking application with design patterns",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "init-db": "node database/init.js",
+    "migrate": "node database/migrate.js"
+  },
+  "keywords": [
+    "booking",
+    "coworking",
+    "nodejs",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "bcrypt": "^5.1.1",
+    "express-session": "^1.17.3",
+    "cookie-parser": "^1.4.6",
+    "stripe": "^14.0.0",
+    "googleapis": "^128.0.0",
+    "nodemailer": "^6.9.7",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
+
